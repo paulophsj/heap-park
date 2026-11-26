@@ -1,0 +1,23 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="sqlalchemy" />
+          <option value="asyncpg" />
+          <option value="pydantic" />
+          <option value="pydantic-settings" />
+          <option value="pyjwt" />
+          <option value="python-multipart" />
+          <option value="httpx" />
+          <option value="pytz" />
+          <option value="openpyxl" />
+          <option value="reportlab" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
